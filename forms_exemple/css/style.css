@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #ee94db, #773271);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(247, 9, 247, 0.637);
+}
+
+#tituloform{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(247, 115, 176);
+}
+
+.Textlabel{
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.campotexto{
+    padding: 12px;
+    border: 1px solid rgb(173, 70, 187);
+    border-radius: 20px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campotexto:focus{
+    border-color: rgb(211, 41, 211);
+    box-shadow: 0 0 5px rgb(105, 24, 121);
+}
+
+#Bnenviar{
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(190, 0, 149);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#Bnenviar:hover{
+    background-color: rgb(145, 16, 138);
+}
+
